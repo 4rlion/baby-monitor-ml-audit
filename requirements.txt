@@ -1,0 +1,11 @@
+pandas==2.2.2
+numpy==1.26.4
+matplotlib==3.8.4
+seaborn==0.13.2
+scikit-learn==1.5.1
+imbalanced-learn==0.12.3
+ipython==8.26.0
+lightgbm==4.6.0
+lime==0.2.0.1
+shap==0.48.0
+diptest==0.10.0
